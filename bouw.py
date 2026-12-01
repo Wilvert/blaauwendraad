@@ -36,7 +36,9 @@ def pagina(pad, titel, omschrijving, inhoud, held=False):
 <title>{volledige_titel}</title>
 <meta name="description" content="{omschrijving}">
 <link rel="canonical" href="https://blaauwendraad.nl{pad}">
-<link rel="icon" href="/assets/img/logo.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
