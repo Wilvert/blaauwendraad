@@ -1,0 +1,90 @@
+@font-face{font-family:"Open Sans";font-weight:300;font-display:swap;src:url(fonts/open-sans-300.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:400;font-display:swap;src:url(fonts/open-sans-regular.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:600;font-display:swap;src:url(fonts/open-sans-600.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:700;font-display:swap;src:url(fonts/open-sans-700.woff2) format("woff2")}
+
+:root{
+  --navy:#142e47;
+  --blauw:#1f7fc4;
+  --groen:#5d9e2f;
+  --tekst:#3a3f44;
+  --licht:#f7f7f7;
+  --lijn:#e7e7e7;
+  --voet:#bec8d6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Open Sans",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.7;color:var(--tekst);background:#fff;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blauw)}
+a:hover{color:var(--navy)}
+h1,h2,h3{color:var(--navy);line-height:1.25;font-weight:600}
+h1{font-size:2.2rem;margin:0 0 1rem}
+h2{font-size:1.5rem;margin:2rem 0 .6rem}
+h3{font-size:1.2rem;margin:0 0 .5rem}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.smal{max-width:780px}
+
+/* kop */
+.bovenbalk{background:var(--navy);color:#fff;font-size:.85rem}
+.bovenbalk .wrap{display:flex;justify-content:flex-end;gap:1.5rem;padding-top:6px;padding-bottom:6px}
+.bovenbalk a{color:#fff;text-decoration:none;white-space:nowrap}
+.bovenbalk a:hover{text-decoration:underline;color:#fff}
+header.kop{background:#fff;border-bottom:1px solid var(--lijn);position:sticky;top:0;z-index:10}
+header.kop .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:12px;padding-bottom:12px}
+.logo img{width:230px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{text-decoration:none;color:var(--navy);font-weight:600;font-size:.95rem;text-transform:uppercase;letter-spacing:.03em;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current=page]{color:var(--blauw);border-bottom-color:var(--groen)}
+
+/* beeld */
+.held{background:url(img/hero.jpg) center/cover no-repeat;min-height:440px;display:flex;align-items:center}
+.held .wrap{width:100%}
+.held .blok{background:rgba(20,46,71,.85);color:#fff;padding:28px 32px;max-width:560px}
+.held h1{color:#fff;font-size:2rem}
+.held p{margin:0 0 1rem}
+.paginabeeld{background:url(img/header.jpg) center/cover no-repeat;height:220px}
+
+/* knoppen */
+.knop{display:inline-block;background:var(--groen);color:#fff;text-decoration:none;font-weight:600;padding:10px 22px;border-radius:3px}
+.knop:hover{background:var(--navy);color:#fff}
+.knop.licht{background:transparent;border:2px solid #fff}
+.knop.licht:hover{background:#fff;color:var(--navy)}
+
+/* inhoud */
+main section{padding:50px 0}
+.grijs{background:var(--licht)}
+.drie{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.drie p{margin:0 0 1rem}
+.duo{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+.duo img{border-radius:4px}
+ul.lijst{padding-left:1.2rem}
+.contactblok{background:var(--navy);color:#fff;padding:30px 32px;border-radius:4px;margin-top:2.5rem}
+.contactblok h2{color:#fff;margin-top:0}
+.contactblok a{color:#fff;font-weight:600}
+.contactblok dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:1rem 0 0}
+.contactblok dt{color:var(--voet)}
+.contactblok dd{margin:0}
+.citaat{font-style:italic;border-left:4px solid var(--groen);padding-left:1rem}
+
+/* voet */
+footer{background:var(--navy);color:var(--voet);font-size:.95rem;padding:40px 0 20px}
+footer h3{color:#fff;font-size:1.1rem}
+footer a{color:#fff}
+footer .onder{border-top:1px solid rgba(255,255,255,.15);margin-top:30px;padding-top:15px;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:800px){
+  body{font-size:16px}
+  .drie,.duo{grid-template-columns:1fr}
+  .held{min-height:360px}
+  .held .blok{padding:22px}
+  h1,.held h1{font-size:1.7rem}
+  .paginabeeld{height:140px}
+  header.kop{position:static}
+  .bovenbalk .wrap{justify-content:center}
+  .bovenbalk .mail{display:none}
+  .logo img{width:190px}
+  nav ul{gap:4px 16px}
+  nav a{font-size:.85rem}
+}
